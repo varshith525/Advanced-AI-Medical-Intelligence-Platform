@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medical AI Dashboard</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ================= Sidebar ================= -->
+
+
+<aside class="sidebar">
+
+
+<div class="logo">
+
+<h2>MediAI Pro</h2>
+
+<p>Clinical Intelligence</p>
+
+</div>
+
+
+
+
+<ul>
+
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<span class="material-symbols-outlined">
+dashboard
+</span>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="scan.html">
+
+<span class="material-symbols-outlined">
+biotech
+</span>
+
+AI Scan
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="reports.html">
+
+<span class="material-symbols-outlined">
+description
+</span>
+
+Reports
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="history.html">
+
+<span class="material-symbols-outlined">
+history
+</span>
+
+History
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="analytics.html">
+
+<span class="material-symbols-outlined">
+insights
+</span>
+
+Analytics
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="settings.html">
+
+<span class="material-symbols-outlined">
+settings
+</span>
+
+Settings
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+</aside>
+
+
+
+
+
+
+
+<!-- ================= Main ================= -->
+
+
+
+<main class="main">
+
+
+
+<header class="topbar">
+
+
+<h2>
+Medical AI Dashboard
+</h2>
+
+
+
+<div class="profile">
+
+
+<img src="https://i.pravatar.cc/80">
+
+
+<div>
+
+
+<h4>
+Varshith
+</h4>
+
+
+<p>
+Administrator
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+
+<!-- ================= Hero ================= -->
+
+
+
+<section class="hero">
+
+
+<h1>
+
+Advanced AI Medical Intelligence Platform
+
+</h1>
+
+
+
+<p>
+
+Deep Learning + Grad-CAM + Gemini AI Powered Chest X-Ray Diagnosis
+
+</p>
+
+
+
+<a href="scan.html">
+
+
+<button type="button">
+
+Start New Scan
+
+</button>
+
+
+</a>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= Cards ================= -->
+
+
+<section class="cards">
+
+
+
+<div class="card">
+
+
+<h2 id="totalScans">
+
+0
+
+</h2>
+
+
+<p>
+Total Scans
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<h2 id="normalCases">
+
+0
+
+</h2>
+
+
+<p>
+Normal Cases
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2 id="pneumoniaCases">
+
+0
+
+</h2>
+
+
+<p>
+Pneumonia Cases
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2 id="averageConfidence">
+
+0%
+
+</h2>
+
+
+<p>
+Average Confidence
+</p>
+
+
+</div>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= Analytics ================= -->
+
+
+
+<section class="analytics">
+
+
+
+<div class="chart-card">
+
+
+<h2>
+Prediction Analytics
+</h2>
+
+
+
+<canvas id="predictionChart">
+
+</canvas>
+
+
+
+</div>
+
+
+
+
+
+<div class="status-card">
+
+
+<h2>
+System Status
+</h2>
+
+
+
+
+<div class="status-item">
+
+
+<span>
+FastAPI
+</span>
+
+
+<strong class="online">
+Running
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="status-item">
+
+
+<span>
+TensorFlow
+</span>
+
+
+<strong class="online">
+Loaded
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="status-item">
+
+
+<span>
+SQLite
+</span>
+
+
+<strong class="online">
+Connected
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="status-item">
+
+
+<span>
+Gemini AI
+</span>
+
+
+<strong class="online">
+Ready
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="status-item">
+
+
+<span>
+Grad-CAM
+</span>
+
+
+<strong class="online">
+Available
+</strong>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= Footer ================= -->
+
+
+
+<footer class="footer">
+
+
+<p>
+
+© 2026 Medical AI Platform
+
+</p>
+
+
+
+<p>
+
+Developed by <strong>Varshith</strong>
+
+</p>
+
+
+
+</footer>
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+<!-- IMPORTANT -->
+
+<script src="js/dashboard.js"></script>
+
+
+
+</body>
+
+
+</html>

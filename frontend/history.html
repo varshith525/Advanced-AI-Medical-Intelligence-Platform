@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prediction History</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>MediAI Pro</h2>
+
+<p>Clinical Intelligence</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<span class="material-symbols-outlined">dashboard</span>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="scan.html">
+<span class="material-symbols-outlined">biotech</span>
+AI Scan
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<span class="material-symbols-outlined">description</span>
+Reports
+</a>
+</li>
+
+<li class="active">
+<a href="history.html">
+<span class="material-symbols-outlined">history</span>
+History
+</a>
+</li>
+
+<li>
+<a href="analytics.html">
+<span class="material-symbols-outlined">insights</span>
+Analytics
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+<span class="material-symbols-outlined">settings</span>
+Settings
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="main">
+
+<header class="topbar">
+
+<h2>Prediction History</h2>
+
+<input
+type="text"
+id="historySearch"
+placeholder="Search history...">
+
+</header>
+
+<section class="recent-table">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Filename</th>
+<th>Prediction</th>
+<th>Confidence</th>
+<th>Date</th>
+
+</tr>
+
+</thead>
+
+<tbody id="historyTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+<script src="js/history.js"></script>
+
+</body>
+
+</html>

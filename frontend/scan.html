@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Chest X-Ray Scan</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= Sidebar ================= -->
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>MediAI Pro</h2>
+<p>Clinical Intelligence</p>
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<span class="material-symbols-outlined">dashboard</span>
+Dashboard
+</a>
+</li>
+
+<li class="active">
+<a href="scan.html">
+<span class="material-symbols-outlined">biotech</span>
+AI Scan
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<span class="material-symbols-outlined">description</span>
+Reports
+</a>
+</li>
+
+<li>
+<a href="history.html">
+<span class="material-symbols-outlined">history</span>
+History
+</a>
+</li>
+
+<li>
+<a href="analytics.html">
+<span class="material-symbols-outlined">insights</span>
+Analytics
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+<span class="material-symbols-outlined">settings</span>
+Settings
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- ================= Main ================= -->
+
+<main class="main">
+
+<header class="topbar">
+<h2>AI Chest X-Ray Scan</h2>
+</header>
+
+<!-- Upload Row -->
+
+<div class="upload-grid">
+
+<div class="upload-card">
+
+<h2>Upload Chest X-Ray</h2>
+
+<p>Supported: JPG • JPEG • PNG</p>
+
+<input
+type="file"
+id="imageInput"
+accept="image/*">
+
+<br><br>
+
+<button
+id="predictBtn"
+type="button">
+
+Analyze X-Ray
+
+</button>
+
+</div>
+
+<div class="preview-card">
+
+<h2>Image Preview</h2>
+
+<img
+
+id="previewImage"
+
+src="https://placehold.co/500x350?text=Upload+X-Ray"
+
+alt="Preview"
+
+>
+
+</div>
+
+</div>
+
+<!-- Result Row -->
+
+<div class="prediction-grid">
+
+<div class="prediction-card">
+
+<h2>Prediction</h2>
+
+<h1 id="prediction">
+
+Waiting...
+
+</h1>
+
+<p>Confidence</p>
+
+<h2 id="confidence">
+
+0%
+
+</h2>
+
+</div>
+
+<div class="prediction-card">
+
+<h2>Grad-CAM</h2>
+
+<img
+
+id="gradcamImage"
+
+src="https://placehold.co/500x350?text=GradCAM"
+
+alt="GradCAM"
+
+>
+
+</div>
+
+<div class="prediction-card">
+
+<h2>AI Medical Report</h2>
+
+<div id="reportText">
+
+Upload an X-Ray image and click Analyze.
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+<script>
+    setInterval(() => {
+        console.log("Alive:", new Date().toLocaleTimeString());
+    }, 1000);
+    </script>
+    
+    <script src="js/scan.js"></script>
+
+<script src="js/scan.js"></script>
+
+</body>
+
+</html>

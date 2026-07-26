@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analytics</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>MediAI Pro</h2>
+
+<p>Clinical Intelligence</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<span class="material-symbols-outlined">dashboard</span>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="scan.html">
+<span class="material-symbols-outlined">biotech</span>
+AI Scan
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<span class="material-symbols-outlined">description</span>
+Reports
+</a>
+</li>
+
+<li>
+<a href="history.html">
+<span class="material-symbols-outlined">history</span>
+History
+</a>
+</li>
+
+<li class="active">
+<a href="analytics.html">
+<span class="material-symbols-outlined">insights</span>
+Analytics
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+<span class="material-symbols-outlined">settings</span>
+Settings
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h2>Analytics Dashboard</h2>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h3>Total Scans</h3>
+
+<h1 id="totalScans">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Normal</h3>
+
+<h1 id="normalCases">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Pneumonia</h3>
+
+<h1 id="pneumoniaCases">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Average Confidence</h3>
+
+<h1 id="averageConfidence">0%</h1>
+
+</div>
+
+</section>
+
+<section
+style="display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:30px;">
+
+<div class="card">
+
+<h3>Prediction Distribution</h3>
+
+<canvas id="pieChart"></canvas>
+
+</div>
+
+<div class="card">
+
+<h3>Scan Statistics</h3>
+
+<canvas id="barChart"></canvas>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/analytics.js"></script>
+
+</body>
+
+</html>
