@@ -1,31 +1,30 @@
 # 🩺 Advanced AI Medical Intelligence Platform
 
-An AI-powered web application for chest X-ray analysis that detects diseases using Deep Learning, generates explainable AI visualizations with Grad-CAM, and produces AI-assisted medical reports using Google's Gemini API.
+An AI-powered web application for **Chest X-ray Disease Detection** using **Deep Learning**, **Grad-CAM Explainable AI**, and **Google Gemini AI** for generating intelligent medical reports.
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-DeepLearning-orange)
-![GitHub](https://img.shields.io/badge/GitHub-Repository-black)
+![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
 
-# 📌 Features
+# 🌟 Features
 
 - 🧠 AI-powered Chest X-ray Disease Detection
-- 🔥 Grad-CAM Explainable AI Heatmaps
-- 🤖 AI-generated Medical Reports using Gemini
-- 📊 Interactive Dashboard
-- 📈 Prediction Analytics
+- 🔥 Grad-CAM Explainable AI Heatmap Visualization
+- 🤖 AI-generated Medical Reports using Google Gemini
+- 📊 Analytics Dashboard
 - 📜 Prediction History
 - ⚙️ User Settings
-- 💻 Responsive User Interface
+- 💾 SQLite Database Integration
 - ⚡ FastAPI Backend
-- 🧠 TensorFlow Deep Learning Model
+- 💻 Responsive User Interface
 
 ---
 
-# 🏗️ Project Architecture
+# 🏗️ System Architecture
 
 ```
                 User
@@ -43,7 +42,7 @@ TensorFlow     Grad-CAM     Gemini AI
    Model      Visualization   Reports
       │
       ▼
-  Prediction Result
+Prediction Result
 ```
 
 ---
@@ -71,12 +70,16 @@ Advanced-AI-Medical-Intelligence-Platform/
 ├── models/
 │   └── model.keras
 │
+├── screenshots/
+│   ├── dashboard.png
+│   ├── scan.png
+│   ├── history.png
+│   ├── analytics.png
+│   ├── reports.png
+│   └── settings.png
+│
 ├── static/
-│   ├── images/
-│   └── icons/
-│
 ├── utils/
-│
 ├── app.py
 ├── predict.py
 ├── gradcam.py
@@ -91,34 +94,29 @@ Advanced-AI-Medical-Intelligence-Platform/
 # 🛠️ Tech Stack
 
 ### Frontend
-
 - HTML5
 - CSS3
 - JavaScript
 
 ### Backend
-
 - FastAPI
 - Python
 
 ### AI & Machine Learning
-
 - TensorFlow
 - Keras
+- EfficientNetB0
 - Grad-CAM
 - OpenCV
 - NumPy
 
-### AI Report Generation
-
+### AI Integration
 - Google Gemini API
 
 ### Database
-
 - SQLite
 
-### Version Control
-
+### Tools
 - Git
 - GitHub
 - Git LFS
@@ -167,7 +165,7 @@ pip install -r requirements.txt
 
 ## Configure Environment Variables
 
-Create a `.env` file in the project root.
+Create a `.env` file.
 
 ```env
 GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
@@ -175,40 +173,45 @@ GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
 
 ---
 
-## Run Backend
-
-```bash
-python app.py
-```
-
-or
+## Run the Backend
 
 ```bash
 uvicorn backend.main:app --reload
 ```
 
----
+or
 
-Open in browser
+```bash
+python app.py
+```
+
+Open your browser:
 
 ```
 http://127.0.0.1:8000
 ```
 
+API Documentation:
+
+```
+http://127.0.0.1:8000/docs
+```
+
 ---
 
-# 🧠 Model Information
+# 🧠 AI Model
 
-Model Architecture:
+**Architecture**
 
 - EfficientNetB0
 - TensorFlow / Keras
 
-Capabilities:
+**Capabilities**
 
 - Chest X-ray Classification
-- Pneumonia Detection
-- Explainable Predictions using Grad-CAM
+- Disease Prediction
+- Explainable AI using Grad-CAM
+- AI-powered Medical Report Generation
 
 ---
 
@@ -221,65 +224,71 @@ Upload Chest X-ray
 Image Preprocessing
         │
         ▼
-TensorFlow Model Prediction
+TensorFlow Prediction
         │
         ▼
 Disease Classification
         │
         ▼
-Grad-CAM Heatmap
+Grad-CAM Visualization
         │
         ▼
 Gemini AI Report Generation
         │
         ▼
-Dashboard & History
+History & Analytics
 ```
 
 ---
 
-# 📸 Screenshots
+# 📸 Application Screenshots
 
-## Dashboard
+## 🏠 Dashboard
 
-(Add Screenshot Here)
-
----
-
-## Scan Page
-
-(Add Screenshot Here)
+![Dashboard](screenshots/dashboard.png)
 
 ---
 
-## Prediction Result
+## 🔍 Scan Page
 
-(Add Screenshot Here)
-
----
-
-## Analytics
-
-(Add Screenshot Here)
+![Scan Page](screenshots/scan.png)
 
 ---
 
-## Reports
+## 📜 Prediction History
 
-(Add Screenshot Here)
+![History](screenshots/history.png)
 
 ---
 
-# 🎯 Future Improvements
+## 📈 Analytics Dashboard
 
-- Multi-Disease Detection
-- User Authentication
-- Doctor Portal
-- Cloud Deployment
-- Patient Management
-- PDF Report Export
-- Email Report Sharing
-- Mobile Application
+![Analytics](screenshots/analytics.png)
+
+---
+
+## 🤖 AI Medical Reports
+
+![Reports](screenshots/reports.png)
+
+---
+
+## ⚙️ Settings
+
+![Settings](screenshots/settings.png)
+
+---
+
+# 🎯 Future Enhancements
+
+- 🔐 User Authentication
+- 👨‍⚕️ Doctor Dashboard
+- 📄 PDF Medical Report Export
+- 📧 Email Report Sharing
+- ☁️ Cloud Deployment
+- 📱 Mobile Application
+- 🦠 Multi-Disease Detection
+- 🌐 Multi-language Support
 
 ---
 
@@ -288,7 +297,8 @@ Dashboard & History
 Contributions are welcome!
 
 1. Fork the repository
-2. Create a feature branch
+
+2. Create a new branch
 
 ```bash
 git checkout -b feature-name
@@ -297,11 +307,37 @@ git checkout -b feature-name
 3. Commit your changes
 
 ```bash
-git commit -m "Added new feature"
+git commit -m "Add new feature"
 ```
 
-4. Push
+4. Push the branch
 
 ```bash
 git push origin feature-name
 ```
+
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Author
+
+**B. Varshith**
+
+📧 Email: **vbvarshith@gmail.com**
+
+🔗 GitHub: https://github.com/varshith525
+
+🔗 LinkedIn: https://www.linkedin.com/in/varshith-bupana-04692825b/
+
+---
+
+# ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
